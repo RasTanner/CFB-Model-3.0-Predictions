@@ -1,6 +1,6 @@
 {
   "step": "43A",
-  "created_utc": "2026-11-28T17:56:23.125794+00:00",
+  "created_utc": "2026-11-29T18:29:45.932779+00:00",
   "model_scope": "2025-2026 only",
   "ridge_alpha": 10.0,
   "recency_half_life_seasons": 1.5,
@@ -10,12 +10,12 @@
     "first_validation_week": 11.0,
     "margin": {
       "games": 246,
-      "mae": 12.807650753526259,
+      "mae": 12.807650753526257,
       "rmse": 16.2039876505072
     },
     "total": {
       "games": 246,
-      "mae": 12.309798511583264,
+      "mae": 12.309798511583265,
       "rmse": 15.337862492204748
     },
     "winner_accuracy": 0.7398373983739838
@@ -26,7 +26,7 @@
     "talent_match_rate_2025": 0.9719934102141681,
     "talent_match_rate_2026": 1.0,
     "coach_match_rate_2025": 0.9719934102141681,
-    "coach_match_rate_2026": 0.9740680713128039,
+    "coach_match_rate_2026": 0.9742351046698873,
     "features": [
       "roster_talent",
       "coach_prior_win_pct"
@@ -35,9 +35,9 @@
   },
   "production": {
     "eligible_2025_completed_games": 607,
-    "eligible_2026_completed_games": 558,
-    "production_training_games": 1165,
-    "eligible_upcoming_2026_games": 59,
+    "eligible_2026_completed_games": 611,
+    "production_training_games": 1218,
+    "eligible_upcoming_2026_games": 10,
     "margin_features_used": [
       "adj_off_epa",
       "adj_def_epa",

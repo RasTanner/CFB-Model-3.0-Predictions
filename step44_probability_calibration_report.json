@@ -10,7 +10,7 @@
   "methods": {
     "raw_sigmoid": {
       "games": 206,
-      "brier_score": 0.1837983162914217,
+      "brier_score": 0.18379831629142165,
       "log_loss": 0.5481901481651359,
       "accuracy": 0.7572815533980582
     },
@@ -22,7 +22,7 @@
     },
     "platt_logistic": {
       "games": 206,
-      "brier_score": 0.18506412495733518,
+      "brier_score": 0.18506412495733515,
       "log_loss": 0.5515961900590527,
       "accuracy": 0.7572815533980582
     },
