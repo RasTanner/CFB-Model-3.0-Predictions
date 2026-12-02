@@ -1,6 +1,6 @@
 {
   "step": "43A",
-  "created_utc": "2026-11-30T23:06:30.446426+00:00",
+  "created_utc": "2026-12-02T07:32:50.955997+00:00",
   "model_scope": "2025-2026 only",
   "ridge_alpha": 10.0,
   "recency_half_life_seasons": 1.5,
@@ -10,15 +10,15 @@
     "first_validation_week": 11.0,
     "margin": {
       "games": 246,
-      "mae": 12.807650753526255,
-      "rmse": 16.2039876505072
+      "mae": 12.797578515699245,
+      "rmse": 16.21530818945518
     },
     "total": {
       "games": 246,
-      "mae": 12.309798511583264,
-      "rmse": 15.337862492204748
+      "mae": 12.310690022383975,
+      "rmse": 15.351053746819428
     },
-    "winner_accuracy": 0.7398373983739838
+    "winner_accuracy": 0.7439024390243902
   },
   "talent_coaching_enrichment": {
     "talent_rows": 272,
