@@ -1,6 +1,6 @@
 {
   "model": "CFB Model 3.0",
-  "generated_at_utc": "2026-12-03T12:16:41.136036+00:00",
+  "generated_at_utc": "2026-12-04T18:42:02.784305+00:00",
   "source_file": "step43a_2026_upcoming_predictions.csv",
   "game_count": 11,
   "columns": [
@@ -116,7 +116,7 @@
       "away_coach_prior_win_pct": "0.6585365853658537",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "15.982128116036481",
+      "step43a_predicted_home_margin": "15.982128116036478",
       "step43a_predicted_total": "55.43158220011142",
       "step43a_predicted_home_score": "35.70685515807395",
       "step43a_predicted_away_score": "19.724727042037472",
@@ -175,10 +175,10 @@
       "away_coach_prior_win_pct": "0.38",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "9.357719255054707",
+      "step43a_predicted_home_margin": "9.357719255054704",
       "step43a_predicted_total": "50.259734979148384",
-      "step43a_predicted_home_score": "29.808727117101547",
-      "step43a_predicted_away_score": "20.451007862046836",
+      "step43a_predicted_home_score": "29.808727117101544",
+      "step43a_predicted_away_score": "20.45100786204684",
       "step43a_predicted_home_win_probability_uncalibrated": "0.7182448154446034"
     },
     {
@@ -203,8 +203,8 @@
       "away_adj_off_epa": "0.04762958339070962",
       "diff_adj_off_epa": "0.226706656939124",
       "home_adj_def_epa": "-0.16097930795857318",
-      "away_adj_def_epa": "-0.15683647196283604",
-      "diff_adj_def_epa": "-0.004142835995737143",
+      "away_adj_def_epa": "-0.15683647196283607",
+      "diff_adj_def_epa": "-0.004142835995737115",
       "home_success_off": "0.4869684499314129",
       "away_success_off": "0.44170096021947874",
       "diff_success_off": "0.04526748971193417",
@@ -234,10 +234,10 @@
       "away_coach_prior_win_pct": "0.660377358490566",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "8.135892436324992",
-      "step43a_predicted_total": "46.444502389900734",
+      "step43a_predicted_home_margin": "8.13589243632499",
+      "step43a_predicted_total": "46.44450238990074",
       "step43a_predicted_home_score": "27.290197413112864",
-      "step43a_predicted_away_score": "19.15430497678787",
+      "step43a_predicted_away_score": "19.154304976787877",
       "step43a_predicted_home_win_probability_uncalibrated": "0.692873822523948"
     },
     {
@@ -293,11 +293,11 @@
       "away_coach_prior_win_pct": "0.46",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "15.999541712655098",
+      "step43a_predicted_home_margin": "15.999541712655091",
       "step43a_predicted_total": "57.347547330006606",
-      "step43a_predicted_home_score": "36.673544521330854",
-      "step43a_predicted_away_score": "20.674002808675752",
-      "step43a_predicted_home_win_probability_uncalibrated": "0.832011979838751"
+      "step43a_predicted_home_score": "36.67354452133085",
+      "step43a_predicted_away_score": "20.67400280867576",
+      "step43a_predicted_home_win_probability_uncalibrated": "0.8320119798387507"
     },
     {
       "season": "2026",
@@ -317,7 +317,7 @@
       "home_field_indicator": "1",
       "home_snapshot_week": "13.0",
       "away_snapshot_week": "13.0",
-      "home_adj_off_epa": "-0.012627084268513633",
+      "home_adj_off_epa": "-0.012627084268513632",
       "away_adj_off_epa": "-0.13594347876816773",
       "diff_adj_off_epa": "0.12331639449965409",
       "home_adj_def_epa": "-0.18053432701017003",
@@ -352,11 +352,11 @@
       "away_coach_prior_win_pct": "",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "8.96758322160222",
+      "step43a_predicted_home_margin": "8.96758322160224",
       "step43a_predicted_total": "46.9766759196933",
-      "step43a_predicted_home_score": "27.97212957064776",
-      "step43a_predicted_away_score": "19.00454634904554",
-      "step43a_predicted_home_win_probability_uncalibrated": "0.7102828815606881"
+      "step43a_predicted_home_score": "27.97212957064777",
+      "step43a_predicted_away_score": "19.00454634904553",
+      "step43a_predicted_home_win_probability_uncalibrated": "0.7102828815606885"
     },
     {
       "season": "2026",
@@ -411,11 +411,11 @@
       "away_coach_prior_win_pct": "0.5",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "1.149418707028949",
+      "step43a_predicted_home_margin": "1.1494187070289374",
       "step43a_predicted_total": "53.779478805862915",
-      "step43a_predicted_home_score": "27.464448756445933",
-      "step43a_predicted_away_score": "26.315030049416983",
-      "step43a_predicted_home_win_probability_uncalibrated": "0.528703872544778"
+      "step43a_predicted_home_score": "27.464448756445925",
+      "step43a_predicted_away_score": "26.31503004941699",
+      "step43a_predicted_home_win_probability_uncalibrated": "0.5287038725447778"
     },
     {
       "season": "2026",
@@ -438,7 +438,7 @@
       "home_adj_off_epa": "-0.09567735139941806",
       "away_adj_off_epa": "-0.04255605518488465",
       "diff_adj_off_epa": "-0.05312129621453341",
-      "home_adj_def_epa": "0.08560440046596986",
+      "home_adj_def_epa": "0.08560440046596984",
       "away_adj_def_epa": "-0.059361077879579026",
       "diff_adj_def_epa": "0.14496547834554888",
       "home_success_off": "0.39820359281437123",
@@ -529,11 +529,11 @@
       "away_coach_prior_win_pct": "0.7678571428571429",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "10.971104721686421",
+      "step43a_predicted_home_margin": "10.971104721686416",
       "step43a_predicted_total": "39.43261182979146",
-      "step43a_predicted_home_score": "25.201858275738942",
-      "step43a_predicted_away_score": "14.23075355405252",
-      "step43a_predicted_home_win_probability_uncalibrated": "0.7497183036952564"
+      "step43a_predicted_home_score": "25.20185827573894",
+      "step43a_predicted_away_score": "14.230753554052523",
+      "step43a_predicted_home_win_probability_uncalibrated": "0.7497183036952562"
     },
     {
       "season": "2026",
@@ -553,12 +553,12 @@
       "home_field_indicator": "1",
       "home_snapshot_week": "13.0",
       "away_snapshot_week": "13.0",
-      "home_adj_off_epa": "0.02085432782432332",
+      "home_adj_off_epa": "0.020854327824323324",
       "away_adj_off_epa": "0.16654246917568347",
       "diff_adj_off_epa": "-0.14568814135136016",
-      "home_adj_def_epa": "-0.02010704812293455",
+      "home_adj_def_epa": "-0.020107048122934543",
       "away_adj_def_epa": "0.015646315394828057",
-      "diff_adj_def_epa": "-0.03575336351776261",
+      "diff_adj_def_epa": "-0.0357533635177626",
       "home_success_off": "0.4472972972972973",
       "away_success_off": "0.47782002534854245",
       "diff_success_off": "-0.030522728051245174",
@@ -574,9 +574,9 @@
       "home_explosive_off": "0.0945945945945946",
       "away_explosive_off": "0.08618504435994931",
       "diff_explosive_off": "0.008409550234645291",
-      "home_net_adj_epa": "0.04096137594725787",
+      "home_net_adj_epa": "0.040961375947257864",
       "away_net_adj_epa": "0.1508961537808554",
-      "diff_net_adj_epa": "-0.10993477783359754",
+      "diff_net_adj_epa": "-0.10993477783359755",
       "has_both_prior_snapshots": "1",
       "snapshot_timing_valid": "1",
       "_source_file": "2026",
@@ -588,7 +588,7 @@
       "away_coach_prior_win_pct": "0.5660377358490566",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "1.9989985979050162",
+      "step43a_predicted_home_margin": "1.998998597905016",
       "step43a_predicted_total": "58.28360896505043",
       "step43a_predicted_home_score": "30.141303781477724",
       "step43a_predicted_away_score": "28.14230518357271",
@@ -647,11 +647,11 @@
       "away_coach_prior_win_pct": "0.5",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "6.484223827894215",
+      "step43a_predicted_home_margin": "6.4842238278942155",
       "step43a_predicted_total": "43.44758938749871",
       "step43a_predicted_home_score": "24.96590660769646",
       "step43a_predicted_away_score": "18.48168277980225",
-      "step43a_predicted_home_win_probability_uncalibrated": "0.6566548622312317"
+      "step43a_predicted_home_win_probability_uncalibrated": "0.6566548622312318"
     },
     {
       "season": "2026",
@@ -706,11 +706,11 @@
       "away_coach_prior_win_pct": "0.6",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "4.116626626489957",
-      "step43a_predicted_total": "56.4224335981898",
-      "step43a_predicted_home_score": "30.26953011233988",
-      "step43a_predicted_away_score": "26.15290348584992",
-      "step43a_predicted_home_win_probability_uncalibrated": "0.6014864870733734"
+      "step43a_predicted_home_margin": "4.1166266264899605",
+      "step43a_predicted_total": "56.422433598189805",
+      "step43a_predicted_home_score": "30.269530112339883",
+      "step43a_predicted_away_score": "26.152903485849922",
+      "step43a_predicted_home_win_probability_uncalibrated": "0.6014864870733735"
     }
   ]
 }
