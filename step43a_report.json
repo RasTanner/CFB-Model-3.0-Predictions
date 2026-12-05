@@ -1,6 +1,6 @@
 {
   "step": "43A",
-  "created_utc": "2026-12-04T18:42:02.123422+00:00",
+  "created_utc": "2026-12-05T18:37:22.035801+00:00",
   "model_scope": "2025-2026 only",
   "ridge_alpha": 10.0,
   "recency_half_life_seasons": 1.5,
@@ -15,7 +15,7 @@
     },
     "total": {
       "games": 246,
-      "mae": 12.310690022383973,
+      "mae": 12.310690022383971,
       "rmse": 15.351053746819428
     },
     "winner_accuracy": 0.7439024390243902
@@ -35,9 +35,9 @@
   },
   "production": {
     "eligible_2025_completed_games": 607,
-    "eligible_2026_completed_games": 611,
-    "production_training_games": 1218,
-    "eligible_upcoming_2026_games": 11,
+    "eligible_2026_completed_games": 616,
+    "production_training_games": 1223,
+    "eligible_upcoming_2026_games": 6,
     "margin_features_used": [
       "adj_off_epa",
       "adj_def_epa",
