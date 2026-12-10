@@ -1,6 +1,6 @@
 {
   "model": "CFB Model 3.0",
-  "generated_at_utc": "2026-12-08T21:44:21.768570+00:00",
+  "generated_at_utc": "2026-12-10T00:34:47.108825+00:00",
   "source_file": "step43a_2026_upcoming_predictions.csv",
   "game_count": 1,
   "columns": [
@@ -117,9 +117,9 @@
       "target_margin": "",
       "target_total": "",
       "step43a_predicted_home_margin": "4.40761343645609",
-      "step43a_predicted_total": "58.644104404677",
-      "step43a_predicted_home_score": "31.525858920566545",
-      "step43a_predicted_away_score": "27.118245484110457",
+      "step43a_predicted_total": "58.644104404676995",
+      "step43a_predicted_home_score": "31.52585892056654",
+      "step43a_predicted_away_score": "27.118245484110453",
       "step43a_predicted_home_win_probability_uncalibrated": "0.608440428736879"
     }
   ]
