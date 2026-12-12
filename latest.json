@@ -1,6 +1,6 @@
 {
   "model": "CFB Model 3.0",
-  "generated_at_utc": "2026-12-11T03:01:29.906826+00:00",
+  "generated_at_utc": "2026-12-12T03:01:35.284652+00:00",
   "source_file": "step43a_2026_upcoming_predictions.csv",
   "game_count": 1,
   "columns": [
@@ -81,12 +81,12 @@
       "home_field_indicator": "0",
       "home_snapshot_week": "14.0",
       "away_snapshot_week": "14.0",
-      "home_adj_off_epa": "0.11771838235044237",
-      "away_adj_off_epa": "0.07039146882227114",
-      "diff_adj_off_epa": "0.04732691352817123",
-      "home_adj_def_epa": "0.18499057780810868",
-      "away_adj_def_epa": "0.13751359352714726",
-      "diff_adj_def_epa": "0.04747698428096142",
+      "home_adj_off_epa": "0.1145413014497405",
+      "away_adj_off_epa": "0.06996984309350585",
+      "diff_adj_off_epa": "0.04457145835623466",
+      "home_adj_def_epa": "0.18549456642300274",
+      "away_adj_def_epa": "0.13761483883644784",
+      "diff_adj_def_epa": "0.0478797275865549",
       "home_success_off": "0.47249190938511326",
       "away_success_off": "0.47913446676970634",
       "diff_success_off": "-0.006642557384593073",
@@ -102,9 +102,9 @@
       "home_explosive_off": "0.08576051779935275",
       "away_explosive_off": "0.09273570324574962",
       "diff_explosive_off": "-0.006975185446396873",
-      "home_net_adj_epa": "-0.06727219545766631",
-      "away_net_adj_epa": "-0.06712212470487612",
-      "diff_net_adj_epa": "-0.00015007075279019344",
+      "home_net_adj_epa": "-0.07095326497326224",
+      "away_net_adj_epa": "-0.067644995742942",
+      "diff_net_adj_epa": "-0.0033082692303202377",
       "has_both_prior_snapshots": "1",
       "snapshot_timing_valid": "1",
       "_source_file": "2026",
@@ -116,11 +116,11 @@
       "away_coach_prior_win_pct": "0.6",
       "target_margin": "",
       "target_total": "",
-      "step43a_predicted_home_margin": "4.407613436456092",
-      "step43a_predicted_total": "58.64410440467701",
-      "step43a_predicted_home_score": "31.52585892056655",
-      "step43a_predicted_away_score": "27.11824548411046",
-      "step43a_predicted_home_win_probability_uncalibrated": "0.608440428736879"
+      "step43a_predicted_home_margin": "4.302357250170375",
+      "step43a_predicted_total": "58.64286323587299",
+      "step43a_predicted_home_score": "31.47261024302168",
+      "step43a_predicted_away_score": "27.170252992851307",
+      "step43a_predicted_home_win_probability_uncalibrated": "0.6059299559841896"
     }
   ]
 }
